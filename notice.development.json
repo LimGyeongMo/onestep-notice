@@ -1,0 +1,14 @@
+{
+  "android": {
+    "latestVersion": "0.0.1",
+    "updateUrl": null
+  },
+  "ios": {
+    "latestVersion": "0.0.1",
+    "updateUrl": null
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "서비스 점검 중입니다."
+  }
+}

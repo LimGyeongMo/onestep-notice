@@ -2,6 +2,8 @@
 
 Android와 iOS의 배포 버전, 업데이트 링크, 공통 점검 상태를 [notice.json](notice.json)에서 관리한다. 앱은 시작하거나 다시 활성화될 때 이 파일을 읽는다. [앱이 읽는 Raw JSON](https://raw.githubusercontent.com/LimGyeongMo/onestep-notice/main/notice.json)
 
+개발 앱은 같은 형식의 [notice.development.json](notice.development.json)을 읽는다. 운영 공지는 `notice.json`만 수정한다. [개발 앱이 읽는 Raw JSON](https://raw.githubusercontent.com/LimGyeongMo/onestep-notice/main/notice.development.json)
+
 ## 현재 설정
 
 ```json
