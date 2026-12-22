@@ -1,9 +1,9 @@
 {
   "android": {
-    "latestVersion": "0.0.1",
+    "latestVersion": "1.0.4",
     "minimumVersion": "0.0.1",
-    "recommendedVersion": "0.0.1",
-    "updateUrl": null
+    "recommendedVersion": "1.0.4",
+    "updateUrl": "https://play.google.com/store/apps/details?id=app.hybrid.diary"
   },
   "ios": {
     "latestVersion": "0.0.1",
