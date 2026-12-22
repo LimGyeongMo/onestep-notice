@@ -1,10 +1,14 @@
 {
   "android": {
     "latestVersion": "0.0.1",
+    "minimumVersion": "0.0.1",
+    "recommendedVersion": "0.0.1",
     "updateUrl": null
   },
   "ios": {
     "latestVersion": "0.0.1",
+    "minimumVersion": "0.0.1",
+    "recommendedVersion": "0.0.1",
     "updateUrl": null
   },
   "maintenance": {
